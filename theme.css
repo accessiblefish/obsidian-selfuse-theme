@@ -544,6 +544,40 @@ body:not(.default-font-color) span.cm-quote.cm-quote-1 {
     font-style: normal;
     color: var(--quote-color);
 }
+body:not(.default-font-color) .markdown-preview-view blockquote .internal-link,
+body:not(.default-font-color)
+    .markdown-source-view
+    .cm-quote.cm-hmd-internal-link {
+    color: var(--link-color);
+}
+body:not(.default-font-color)
+    .markdown-preview-view
+    blockquote
+    .internal-link.is-unresolved {
+    color: var(--link-unresolved-color);
+}
+body:not(.default-font-color) .markdown-preview-view blockquote .external-link,
+body:not(.default-font-color) .markdown-source-view .cm-quote.cm-link,
+body:not(.default-font-color) .markdown-source-view .cm-quote.cm-url {
+    color: var(--link-external-color);
+}
+body:not(.default-font-color)
+    .markdown-preview-view
+    blockquote
+    .internal-link:hover,
+body:not(.default-font-color)
+    .markdown-source-view
+    .cm-quote.cm-hmd-internal-link:hover {
+    color: var(--link-color-hover);
+}
+body:not(.default-font-color)
+    .markdown-preview-view
+    blockquote
+    .external-link:hover,
+body:not(.default-font-color) .markdown-source-view .cm-quote.cm-link:hover,
+body:not(.default-font-color) .markdown-source-view .cm-quote.cm-url:hover {
+    color: var(--link-external-color-hover);
+}
 body .markdown-preview-view blockquote {
     background-color: var(--quote-background);
 }
